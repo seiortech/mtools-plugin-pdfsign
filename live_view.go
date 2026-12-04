@@ -209,6 +209,7 @@ func (s *pdfSignServer) buildTopBarNodeLocked() pluginapi.UINode {
 							Height:   28,
 							Width:    28,
 							Disabled: s.currentPage <= 1,
+							Tooltip:  "Previous Page",
 						}),
 					},
 					{
@@ -233,6 +234,7 @@ func (s *pdfSignServer) buildTopBarNodeLocked() pluginapi.UINode {
 							Height:   28,
 							Width:    28,
 							Disabled: s.currentPage >= s.pageCount,
+							Tooltip:  "Next Page",
 						}),
 					},
 				},
@@ -260,6 +262,7 @@ func (s *pdfSignServer) buildTopBarNodeLocked() pluginapi.UINode {
 							Height:   28,
 							Width:    28,
 							Disabled: s.zoom <= minZoomFactor+0.01,
+							Tooltip:  "Zoom Out",
 						}),
 					},
 					{
@@ -284,6 +287,7 @@ func (s *pdfSignServer) buildTopBarNodeLocked() pluginapi.UINode {
 							Height:   28,
 							Width:    28,
 							Disabled: s.zoom >= maxZoomFactor-0.01,
+							Tooltip:  "Zoom In",
 						}),
 					},
 					{
@@ -1044,6 +1048,7 @@ func (s *pdfSignServer) buildExportBannerLocked() *pluginapi.UINode {
 								Variant:  "ghost",
 								Width:    24,
 								Height:   24,
+								Tooltip:  "Dismiss",
 							}),
 						},
 					},

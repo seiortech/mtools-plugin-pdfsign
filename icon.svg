@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <g transform="translate(0 6)">
+
+    <!-- raised pen -->
+    <g transform="rotate(10 30 84)">
+      <rect x="24" y="64" width="13" height="48" rx="5.5" fill="#64ffda" stroke="#0a192f" stroke-width="4.5" stroke-linejoin="round" />
+      <path d="M 24.5 66 L 30.5 48 L 36.5 66 Z" fill="#0a192f" stroke="#0a192f" stroke-width="3" stroke-linejoin="round" />
+      <path d="M 30.5 52 L 30.5 60" stroke="#64ffda" stroke-width="1.6" stroke-linecap="round" />
+      <path d="M 24 76 L 37 76" stroke="#0a192f" stroke-width="3" />
+    </g>
+
+    <!-- tentacle legs and arms (tucked behind the head) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#0a192f" stroke-width="14">
+        <path d="M 66 148 C 54 164, 50 182, 60 196 C 57 203, 48 199, 51 191" />
+        <path d="M 88 150 C 88 166, 92 182, 86 194 C 83 199, 77 195, 80 189" />
+        <path d="M 112 150 C 112 166, 108 182, 114 194 C 117 199, 123 195, 120 189" />
+        <path d="M 134 148 C 146 164, 150 182, 140 196 C 143 203, 152 199, 149 191" />
+        <path d="M 56 124 Q 30 134 30 106" />
+        <path d="M 144 126 Q 164 134 170 164" />
+      </g>
+      <g stroke="#64ffda" stroke-width="6">
+        <path d="M 66 148 C 54 164, 50 182, 60 196 C 57 203, 48 199, 51 191" />
+        <path d="M 88 150 C 88 166, 92 182, 86 194 C 83 199, 77 195, 80 189" />
+        <path d="M 112 150 C 112 166, 108 182, 114 194 C 117 199, 123 195, 120 189" />
+        <path d="M 134 148 C 146 164, 150 182, 140 196 C 143 203, 152 199, 149 191" />
+        <path d="M 56 124 Q 30 134 30 106" />
+        <path d="M 144 126 Q 164 134 170 164" />
+      </g>
+    </g>
+
+    <!-- antennae -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 80 48 Q 76 32 62 26" stroke="#0a192f" stroke-width="11" />
+      <path d="M 80 48 Q 76 32 62 26" stroke="#64ffda" stroke-width="4" />
+      <path d="M 120 48 Q 124 32 138 26" stroke="#0a192f" stroke-width="11" />
+      <path d="M 120 48 Q 124 32 138 26" stroke="#64ffda" stroke-width="4" />
+    </g>
+    <g fill="#64ffda" stroke="#0a192f" stroke-width="4.5">
+      <circle cx="60" cy="24" r="6.5" />
+      <circle cx="140" cy="24" r="6.5" />
+    </g>
+
+    <!-- domed head -->
+    <path d="M 46 112 C 44 66, 68 40, 100 40 C 132 40, 156 66, 154 112 C 153 134, 142 150, 124 150 L 76 150 C 58 150, 47 134, 46 112 Z" fill="#64ffda" stroke="#0a192f" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- skin spots -->
+    <g fill="#0a192f" fill-opacity="0.5">
+      <circle cx="66" cy="66" r="3.2" />
+      <circle cx="76" cy="55" r="2.2" />
+      <circle cx="58" cy="80" r="2.2" />
+      <circle cx="134" cy="66" r="3.2" />
+      <circle cx="124" cy="55" r="2.2" />
+      <circle cx="142" cy="80" r="2.2" />
+    </g>
+
+    <!-- third eye -->
+    <circle cx="100" cy="70" r="6.5" fill="#0a192f" />
+    <circle cx="98.5" cy="68.5" r="2.2" fill="#64ffda" />
+
+    <!-- slanted alien eyes -->
+    <ellipse cx="78" cy="98" rx="17" ry="11.5" transform="rotate(20 78 98)" fill="#0a192f" />
+    <ellipse cx="122" cy="98" rx="17" ry="11.5" transform="rotate(-20 122 98)" fill="#0a192f" />
+    <circle cx="73" cy="94" r="3.8" fill="#64ffda" />
+    <circle cx="117" cy="94" r="3.8" fill="#64ffda" />
+    <circle cx="83" cy="101" r="1.8" fill="#64ffda" />
+    <circle cx="127" cy="101" r="1.8" fill="#64ffda" />
+
+    <!-- jagged grin -->
+    <path d="M 72 121 Q 100 117 128 121 Q 126 140 100 142 Q 74 140 72 121 Z" fill="#0a192f" stroke="#0a192f" stroke-width="3" stroke-linejoin="round" />
+    <path d="M 75 118 L 75 121 L 80 130 L 86 121 L 92 131 L 98 121 L 104 131 L 110 121 L 116 130 L 121 121 L 125 128 L 125 118 Z" fill="#64ffda" />
+    <path d="M 86 141 L 91 134 L 96 142 Z M 104 142 L 109 134 L 114 141 Z" fill="#64ffda" />
+
+    <!-- signed document -->
+    <g transform="translate(6 0) rotate(7 199 157)">
+      <path d="M 172 112 L 204 112 L 226 134 L 226 196 Q 226 202 220 202 L 178 202 Q 172 202 172 196 Z" fill="#64ffda" stroke="#0a192f" stroke-width="5" stroke-linejoin="round" />
+      <path d="M 204 112 L 204 128 Q 204 134 210 134 L 226 134 Z" fill="#0a192f" fill-opacity="0.55" stroke="#0a192f" stroke-width="3.5" stroke-linejoin="round" />
+      <g stroke="#0a192f" stroke-width="3.5" stroke-linecap="round">
+        <path d="M 180 122 L 196 122" />
+        <path d="M 180 146 L 218 146" />
+        <path d="M 180 156 L 210 156" />
+      </g>
+      <path d="M 182 171 L 187 178 M 187 171 L 182 178" fill="none" stroke="#0a192f" stroke-width="2.4" stroke-linecap="round" />
+      <path d="M 191 178 C 194 164, 199 164, 199 174 C 199 183, 204 168, 208 169 C 212 170, 209 180, 215 175 C 218 172, 219 177, 223 173" fill="none" stroke="#0a192f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 178 184 L 222 184" stroke="#0a192f" stroke-width="2.4" stroke-linecap="round" />
+      <circle cx="224" cy="200" r="10.5" fill="#0a192f" stroke="#64ffda" stroke-width="3.5" />
+      <path d="M 218.5 200 L 222.5 204 L 229.5 195.5" fill="none" stroke="#64ffda" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- tentacle tips gripping pen and page -->
+    <g fill="#64ffda" stroke="#0a192f" stroke-width="4.5" stroke-linejoin="round">
+      <circle cx="30" cy="108" r="9" />
+      <circle cx="170" cy="172" r="9.5" />
+      <ellipse cx="177" cy="164" rx="4.5" ry="5.5" />
+    </g>
+  </g>
+</svg>

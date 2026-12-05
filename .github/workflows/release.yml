@@ -74,7 +74,7 @@ jobs:
           go build -buildvcs=false -trimpath -ldflags="-s -w" -o dist/bin/tool .
 
       - name: Install mtools-plugin CLI
-        run: go install github.com/seiortech/mtools-sdk/cmd/mtools-plugin@v0.2.2
+        run: go install github.com/seiortech/mtools-sdk/cmd/mtools-plugin@v0.2.11
 
       - name: Pack and verify signed bundle
         env:
